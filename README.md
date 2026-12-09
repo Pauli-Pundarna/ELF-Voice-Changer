@@ -45,8 +45,8 @@ Just nu är ELF Voice Changer byggt i **Python**, men projektet är strukturerat
 
 ```bash
 # Klona repot
-git clone https://github.com/Pauli-Pundarna/Voice-Changer.git
-cd Voice-Changer
+git clone https://github.com/Pauli-Pundarna/ELF-Voice-Changer.git
+cd ELF-Voice-Changer
 ```
 
 ---
