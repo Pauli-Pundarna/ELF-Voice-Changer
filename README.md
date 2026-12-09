@@ -1,4 +1,4 @@
-# 🎙️ VoiceBox
+# 🎙️ ELF Voice Changer
 
 <div align="center">
 
@@ -13,7 +13,7 @@
 
 ## 📖 Om projektet
 
-**VoiceBox** är en GUI-applikation som låter dig ändra din röst i realtid. Projektet är byggt som ett gymnasiearbete av tre engagerade gymnasieelever under organisationen **Pauli Pundarna**.
+**ELF Voice Changer** är en Python baserad GUI-applikation som låter dig ändra din röst i realtid. Projektet är byggt som ett gymnasiearbete av tre engagerade gymnasieelever under organisationen **Pauli Pundarna**.
 
 ### ✨ Funktioner
 
@@ -35,7 +35,7 @@
 
 </div>
 
-Just nu är VoiceBox byggt i **Python**, men projektet är strukturerat för att kunna växa med fler språk framöver. Den här sektionen uppdateras allt eftersom tech-stacken utökas.
+Just nu är ELF Voice Changer byggt i **Python**, men projektet är strukturerat för att kunna växa med fler språk framöver. Den här sektionen uppdateras allt eftersom tech-stacken utökas.
 
 ---
 
@@ -45,8 +45,8 @@ Just nu är VoiceBox byggt i **Python**, men projektet är strukturerat för att
 
 ```bash
 # Klona repot
-git clone https://github.com/Pauli-Pundarna/VoiceBox.git
-cd VoiceBox
+git clone https://github.com/Pauli-Pundarna/Voice-Changer.git
+cd Voice-Changer
 ```
 
 ---
@@ -75,9 +75,9 @@ Ett projekt skapat med engagemang av tre gymnasieelever:
 
 | Namn | GitHub | Roll |
 |------|--------|------|
-| _Felix Ode_ | [@kloudv](https://github.com/kloudv) | _t.ex. GUI & ljudeffekter_ |
-| _Lorik Gashi_ | [@LorreG](https://github.com/LorreG) | _t.ex. Realtidsröständring_ |
-| _Emilie Music_ | [@Mil1eMuci](https://github.com/Mil1eMuci) | _t.ex. Pitch-shifting_ |
+| _Felix Ode_ | [@kloudv](https://github.com/kloudv) | _Hemsida & design_ |
+| _Lorik Gashi_ | [@LorreG](https://github.com/LorreG) | _..._ |
+| _Emilie Music_ | [@Mil1eMuci](https://github.com/Mil1eMuci) | _Rösteffekter_ |
 
 <div align="center">
 
