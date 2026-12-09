@@ -20,7 +20,6 @@
 - 🎚️ **Realtidsröständring** – hör förändringen direkt, ingen väntan
 - 🎵 **Pitch-shifting** – höj eller sänk tonläget på din röst
 - 🧪 **Fler ljudeffekter** – experimentera med olika röstfilter
-- 🖥️ **Grafiskt gränssnitt (GUI)** – enkelt och användarvänligt
 
 > Fler funktioner är på gång — håll utkik! 👀
 
